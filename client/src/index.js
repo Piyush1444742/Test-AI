@@ -1,9 +1,7 @@
-function checkEvenOdd(num) {
-    if (num % 2 === 0) {
-        return "Even";
-    } else {
-        return "Odd";
-    }
-}
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App';
 
-console.log(checkEvenOdd(10));
+const container = document.getElementById('root');
+const root = createRoot(container);
+root.render(<App />);
